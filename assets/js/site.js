@@ -118,3 +118,27 @@
     if (subj && field && !field.value) field.value = subj;
   } catch (e) {}
 })();
+
+/* People: open/close profile dialogs */
+(function () {
+  var opens = document.querySelectorAll("[data-profile]");
+  if (!opens.length) return;
+  opens.forEach(function (b) {
+    b.addEventListener("click", function () {
+      var d = document.getElementById(b.getAttribute("data-profile"));
+      if (!d) return;
+      if (typeof d.showModal === "function") { d.showModal(); } else { d.setAttribute("open", ""); }
+      document.body.style.overflow = "hidden";
+    });
+  });
+  document.querySelectorAll(".pdialog").forEach(function (d) {
+    var close = function () { if (d.close) d.close(); else d.removeAttribute("open"); };
+    d.querySelector(".pclose").addEventListener("click", close);
+    d.addEventListener("click", function (e) { if (e.target === d) close(); });
+    d.addEventListener("close", function () { document.body.style.overflow = ""; });
+  });
+  if (location.hash) {
+    var t = document.getElementById("dlg-" + location.hash.slice(1));
+    if (t && t.showModal) { t.showModal(); document.body.style.overflow = "hidden"; }
+  }
+})();
