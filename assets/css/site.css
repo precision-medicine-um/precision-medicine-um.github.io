@@ -465,7 +465,23 @@ body.lab-m { --accent: var(--orange); }
 .ph-ic { width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; background: linear-gradient(135deg, var(--orange), var(--amber)); color: #fff; flex: none; box-shadow: var(--shadow); }
 .ph-ic.r { background: linear-gradient(135deg, var(--cyan), #2f6fd6); }
 .ph-ic svg { width: 24px; height: 24px; }
-.people-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 22px; }
+.people-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 16px; }
+@media (min-width: 641px) {
+  .people-grid .person { border-radius: 18px; }
+  .people-grid .person-body { padding: 12px 14px 12px; }
+  .people-grid .person h3 { font-size: 16px; margin: 8px 0 2px; }
+  .people-grid .person .prole { font-size: 12.5px; margin: 0 0 10px; }
+  .people-grid .pchips { gap: 4px; }
+  .people-grid .pchip { font-size: 10.5px; padding: 3px 8px; gap: 5px; }
+  .people-grid .pchip i { width: 6px; height: 6px; }
+  .people-grid .pfoot { padding-top: 10px; gap: 6px; }
+  .people-grid .picons { gap: 5px; }
+  .people-grid .picon { width: 26px; height: 26px; border-radius: 8px; }
+  .people-grid .picon svg { width: 15px; height: 15px; }
+  .people-grid .pmore { font-size: 0; gap: 0; width: 28px; height: 28px; padding: 0; justify-content: center; flex: none; }
+  .people-grid .pmore svg { width: 15px; height: 15px; }
+  .people-grid .pview { font-size: 11px; padding: 5px 9px; left: 8px; bottom: 8px; }
+}
 .person { background: var(--white); border: 1px solid var(--line); border-radius: 24px; box-shadow: var(--shadow); overflow: hidden; display: flex; flex-direction: column; transition: transform .2s, box-shadow .2s; }
 .person:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
 .person-photo { position: relative; display: block; border: 0; padding: 0; margin: 0; cursor: pointer; background: linear-gradient(135deg, #fde7da, #dff2fb); aspect-ratio: 1 / 0.92; overflow: hidden; width: 100%; }
