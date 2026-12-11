@@ -496,7 +496,7 @@ body.lab-m { --accent: var(--orange); }
 .picon { width: 32px; height: 32px; border-radius: 10px; display: grid; place-items: center; background: var(--paper); border: 1px solid var(--line); transition: background .15s, transform .15s; }
 .picon svg { width: 18px; height: 18px; }
 .picon:hover { transform: translateY(-2px); background: #fff; }
-.l-scholar { color: #4285f4; } .l-linkedin { color: #0a66c2; } .l-orcid { color: #a6ce39; }
+.l-scholar { color: #4285f4; } .l-linkedin { color: #0a66c2; } .l-orcid { color: #a6ce39; } .l-github { color: #24292f; } .l-web { color: #0f766e; }
 .pmore { display: inline-flex; align-items: center; gap: 6px; border: 0; background: var(--navy); color: #fff; font: inherit; font-weight: 700; font-size: 13px; padding: 7px 12px; border-radius: 999px; cursor: pointer; transition: background .15s; white-space: nowrap; }
 .pmore svg { width: 16px; height: 16px; }
 .pmore:hover { background: var(--orange); }
